@@ -25,8 +25,7 @@ export const manifest = setupManifest({
     roblosats: {
       source: {
         dockerTag:
-          // PUBLISH: pin the digest of the pushed v0.9.19 image
-          'ghcr.io/kilombino/roblosats-client:v0.9.19',
+          'ghcr.io/kilombino/roblosats-client:v0.9.19@sha256:97d6b5f9699e909ecdaa0c0a7fc842663af87616e285ed86e4d9b7b7fa005e29',
       },
       arch: ['x86_64', 'aarch64'],
     },
