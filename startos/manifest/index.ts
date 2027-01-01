@@ -25,7 +25,7 @@ export const manifest = setupManifest({
     roblosats: {
       source: {
         dockerTag:
-          'ghcr.io/kilombino/roblosats-client:v0.9.22@sha256:6052adcdb9064f3b10fc63308842b9d31223c4c4ed35c1d81f8328b0c9915856',
+          'ghcr.io/kilombino/roblosats-client:v0.9.23@sha256:310ec59c379e6bccdf9f47643dc227b91cbca4fd424a0648153eba96dc4d63a2',
       },
       arch: ['x86_64', 'aarch64'],
     },
